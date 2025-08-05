@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Oylama Sitesi</title>
+  <style>
+    .image-box {
+      display: inline-block;
+      text-align: center;
+      margin: 10px;
+    }
+    img {
+      width: 150px;
+      height: auto;
+      display: block;
+    }
+    button {
+      padding: 10px;
+      font-size: 16px;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Oylama Sayfası</h1>
+
+  <div id="voting-area">
+    <div class="image-box">
+      <img src="C:\Users\topra\Desktop\Yeni klasör\resimler\Arcade Bloom.png">
+      <button onclick="vote(0)">OYLA</button>
+      <p id="voteCount0">0 kişi oy verdi</p>
+    </div>
+
+    <div class="image-box">
+      <img src="C:\Users\topra\Desktop\Yeni klasör\resimler\Glitch Forge.png">
+      <button onclick="vote(1)">OYLA</button>
+      <p id="voteCount1">0 kişi oy verdi</p>
+    </div>
+
+    <div class="image-box">
+      <img src="C:\Users\topra\Desktop\Yeni klasör\resimler\Macenus.jpg">
+      <button onclick="vote(2)">OYLA</button>
+      <p id="voteCount2">0 kişi oy verdi</p>
+    </div>
+
+    <div class="image-box">
+      <img src="C:\Users\topra\Desktop\Yeni klasör\resimler\Resminlogsu.png">
+      <button onclick="vote(3)">OYLA</button>
+      <p id="voteCount3">0 kişi oy verdi</p>
+    </div>
+
+    <div class="image-box">
+      <img src="C:\Users\topra\Desktop\Yeni klasör\resimler\Gltch forge.png">
+      <button onclick="vote(4)">OYLA</button>
+      <p id="voteCount4">0 kişi oy verdi</p>
+    </div>
+  </div>
+
+  <script>
+    let votes = [0, 0, 0, 0, 0];
+
+    function vote(index) {
+      votes[index]++;
+      document.getElementById("voteCount" + index).innerText = votes[index] + " kişi oy verdi";
+    }
+  </script>
+</body>
+</html>
